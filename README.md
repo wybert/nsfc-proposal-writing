@@ -14,9 +14,9 @@
 
 ## 安装
 
-本技能遵循通用的 Agent Skills 目录规范，核心是 `SKILL.md` 及随附的 `references/`。Kimi Code、Claude Code、OpenCode、Codex 和 WorkBuddy 都可以使用，区别主要在安装位置与调用方式。
+本技能遵循通用的 Agent Skills 目录规范，核心是 `SKILL.md` 及随附的 `references/`，不依赖某个特定模型或客户端。任何兼容该规范的 Agent 都可以使用；下方客户端只是常见示例，不是完整的支持列表，区别主要在安装位置与调用方式。
 
-以下命令适用于 macOS / Linux。请将整个仓库克隆为技能目录，不要只复制 `SKILL.md`，否则 Agent 无法读取配套笔记。
+以下命令适用于 macOS / Linux。请将整个仓库克隆为技能目录，不要只复制 `SKILL.md`，否则 Agent 无法读取配套笔记。其他客户端可参考其技能目录配置，以相同结构安装整个目录。
 
 ### Kimi Code
 
